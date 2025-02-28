@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu"
+        android:icon="@android:drawable/ic_menu_send"
+        android:title="Menu"/>
+
+    <item
+        android:id="@+id/oficina"
+        android:icon="@android:drawable/ic_notification_overlay"
+        android:title="oficina"
+        />
+
+    <item
+        android:id="@+id/chepa"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="droga"
+        />
+
+</menu>
