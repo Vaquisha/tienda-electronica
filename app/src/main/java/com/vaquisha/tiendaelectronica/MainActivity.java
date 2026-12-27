@@ -18,6 +18,7 @@ public class MainActivity extends AppCompatActivity {
         goToRegister.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, RegisterActivity.class);
             startActivity(intent);
+            /* Un pequeño snippet para cambiar la animación por defecto al cambio de activity */
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE){
                 overrideActivityTransition(
                         OVERRIDE_TRANSITION_OPEN,

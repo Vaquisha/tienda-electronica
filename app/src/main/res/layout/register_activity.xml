@@ -119,5 +119,20 @@
             android:background="#fcd303"
             android:text="Regístrate"
             android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/backBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="35px"
+            android:layout_marginStart="2dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginBottom="2dp"
+            android:background="#fcd303"
+            android:text="Cancelar"
+            android:textSize="18sp" />
     </LinearLayout>
 </RelativeLayout>
