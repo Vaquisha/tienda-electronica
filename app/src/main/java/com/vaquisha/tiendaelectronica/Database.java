@@ -30,7 +30,8 @@ public class Database extends SQLiteOpenHelper {
     }
 
     public boolean login(String email, String password) {
-        try (Cursor c = getReadableDatabase().rawQuery("SELECT id FROM accounts WHERE correo = ? AND password = ?", new String[]{email, password})) {
+        try (Cursor c = getReadableDatabase().
+                rawQuery("SELECT id FROM accounts WHERE email = ? AND password = ?", new String[]{email, password})) {
             return c.moveToFirst();
         }
     }

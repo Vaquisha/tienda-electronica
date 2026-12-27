@@ -8,28 +8,10 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
-/**
- * A simple {@link Fragment} subclass.
- * Use the {@link TercerFragment#newInstance} factory method to
- * create an instance of this fragment.
- */
 public class TercerFragment extends Fragment {
 
     public TercerFragment() {
         // Required empty public constructor
-    }
-
-    public static TercerFragment newInstance(String param1, String param2) {
-        TercerFragment fragment = new TercerFragment();
-
-        return fragment;
-    }
-
-    @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        if (getArguments() != null) {
-        }
     }
 
     @Override
