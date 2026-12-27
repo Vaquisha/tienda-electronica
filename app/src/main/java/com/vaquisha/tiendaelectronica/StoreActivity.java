@@ -1,29 +1,39 @@
 package com.vaquisha.tiendaelectronica;
 
 import android.os.Bundle;
-import android.view.View;
-
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.fragment.app.Fragment;
-import androidx.fragment.app.FragmentTransaction;
+import androidx.navigation.NavController;
+import androidx.navigation.fragment.NavHostFragment;
+import androidx.navigation.ui.NavigationUI;
+
+import com.vaquisha.tiendaelectronica.databinding.TiendaBottomMenuBinding;
 
 public class StoreActivity extends AppCompatActivity {
-    FragmentTransaction fragmentTransaction;
-    Fragment PrimerFragment, SegundoFragment, TercerFragment;
+
     @Override
     protected void onCreate(Bundle savedInstanceState){
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.tienda_bottom_menu);
 
-        PrimerFragment = new PrimerFragment();
-        SegundoFragment = new SegundoFragment();
-        TercerFragment = new TercerFragment();
+        /* Cargamos el diseño de la actividad y los fragments con el ViewBinding */
+        TiendaBottomMenuBinding binding = TiendaBottomMenuBinding.inflate(getLayoutInflater());
+        setContentView(binding.getRoot());
 
-        getSupportFragmentManager().beginTransaction().
-                add(R.id.fragment_container,PrimerFragment).
-                commit();
-    }
-    public void onClick(View view){
-        switch (view.getId()){}
+        /* Buscamos y cargamos el contenedor de fragments */
+        NavHostFragment navHostFragment = (NavHostFragment) getSupportFragmentManager()
+                .findFragmentById(R.id.fragment_container);
+
+        /* Se comprueba con una condicional si este existe */
+        if (navHostFragment != null) {
+
+            /* Obtenemos el controlador de navegación */
+            NavController navController = navHostFragment.getNavController();
+
+            /*Lo conectamos con el menú UI*/
+            NavigationUI.setupWithNavController(binding.storeMenu, navController);
+
+         /* Si no existe, se cierra la aplicación con un error */
+        } else {
+            throw new IllegalStateException("NavHostFragment not found");
+        }
     }
 }
