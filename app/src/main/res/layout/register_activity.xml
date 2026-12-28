@@ -2,10 +2,11 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tex"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity"
-    android:background="#adf7f4">
+    android:background="?attr/colorOnBackground"
+    tools:context=".MainActivity">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -30,14 +31,14 @@
                 android:layout_height="300px"
                 android:layout_margin="50px"
                 android:layout_marginEnd="150px"
-                app:srcCompat="@drawable/zarla_cofre_secreto_1x1_2400x2400_20220216_cwf7wcwmmm3jfj9fpm38" />
+                app:srcCompat="@drawable/zarla_cofre_secreto" />
         </FrameLayout>
 
         <TextView
             android:id="@+id/textView3"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_margin="40px"
+            android:layout_margin="30px"
             android:layout_marginStart="5dp"
             android:layout_marginLeft="5dp"
             android:layout_marginTop="5dp"
@@ -66,13 +67,15 @@
             android:hint="Ingresa tu email"
             android:inputType="textEmailAddress"
             android:padding="50px"
+            android:textColor="?attr/colorSecondary"
+            android:textColorHint="?attr/colorSecondary"
             android:textStyle="normal" />
 
         <TextView
             android:id="@+id/textView4"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_margin="40px"
+            android:layout_margin="30px"
             android:layout_marginStart="5dp"
             android:layout_marginLeft="5dp"
             android:layout_marginTop="5dp"
@@ -103,6 +106,8 @@
             android:inputType="textPassword"
             android:padding="50px"
             android:singleLine="false"
+            android:textColor="?attr/colorSecondary"
+            android:textColorHint="?attr/colorSecondary"
             android:textStyle="normal" />
 
         <Button
@@ -116,8 +121,10 @@
             android:layout_marginEnd="5dp"
             android:layout_marginRight="5dp"
             android:layout_marginBottom="2dp"
-            android:background="#fcd303"
+            android:background="?attr/colorPrimary"
             android:text="Regístrate"
+            android:textColor="?attr/colorSecondary"
+            android:textColorHighlight="?attr/colorSecondary"
             android:textSize="18sp" />
 
         <Button
@@ -131,8 +138,10 @@
             android:layout_marginEnd="5dp"
             android:layout_marginRight="5dp"
             android:layout_marginBottom="2dp"
-            android:background="#fcd303"
+            android:background="?attr/colorPrimary"
             android:text="Cancelar"
+            android:textColor="?attr/colorSecondary"
+            android:textColorHighlight="?attr/colorSecondary"
             android:textSize="18sp" />
     </LinearLayout>
 </RelativeLayout>

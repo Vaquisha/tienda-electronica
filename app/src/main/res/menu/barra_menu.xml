@@ -2,19 +2,17 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
         android:id="@+id/menu"
-        android:icon="@android:drawable/ic_menu_send"
-        android:title="Menú"/>
+        android:icon="@drawable/home_button"
+        android:title="Menú" />
 
     <item
-        android:id="@+id/oficina"
-        android:icon="@android:drawable/ic_notification_overlay"
-        android:title="oficina"
-        />
+        android:id="@+id/products"
+        android:icon="@drawable/shop_cart"
+        android:title="Productos" />
 
     <item
-        android:id="@+id/chepa"
-        android:icon="@android:drawable/ic_input_add"
-        android:title="droga"
-        />
+        android:id="@+id/account"
+        android:icon="@drawable/account_icon"
+        android:title="Perfil" />
 
 </menu>

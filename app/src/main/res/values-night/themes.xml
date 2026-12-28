@@ -1,7 +1,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.TiendaElectronica" parent="Theme.AppCompat.Light.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    <style name="Base.Theme.TiendaElectronica" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorOnBackground">#618A5E </item>
+        <item name="colorPrimary">#00695C</item>
+        <item name="colorSecondary">#E0DCDC</item>
+        <item name="bottomNavigationStyle">@style/Widget.TiendaElectronica.BottomNavigationView</item>
     </style>
+
+    <style name="Theme.TiendaElectronica" parent="Base.Theme.TiendaElectronica" />
 </resources>

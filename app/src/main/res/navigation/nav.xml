@@ -11,12 +11,12 @@
         tools:layout="@layout/fragment_primer"/>
 
     <fragment
-        android:id="@+id/oficina"
+        android:id="@+id/products"
         android:name="com.vaquisha.tiendaelectronica.SegundoFragment"
         tools:layout="@layout/fragment_segundo"/>
 
     <fragment
-        android:id="@+id/chepa"
+        android:id="@+id/account"
         android:name="com.vaquisha.tiendaelectronica.TercerFragment"
         tools:layout="@layout/fragment_tercer"/>
 

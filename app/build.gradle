@@ -23,6 +23,7 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
+    /* Esta líena es para habilitar el viewBinding y poder navegar entre fragments */
     buildFeatures{
         viewBinding true
     }

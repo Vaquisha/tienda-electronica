@@ -1,9 +1,16 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.TiendaElectronica" parent="Theme.AppCompat.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Base.Theme.TiendaElectronica" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorOnBackground">#A3E2DE </item>
+        <item name="colorPrimary">#78B6B0</item>
+        <item name="colorSecondary">#5D5D5D</item>
+        <item name="bottomNavigationStyle">@style/Widget.TiendaElectronica.BottomNavigationView</item>
     </style>
 
     <style name="Theme.TiendaElectronica" parent="Base.Theme.TiendaElectronica" />
+
+    <style name="Widget.TiendaElectronica.BottomNavigationView"
+        parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="itemHorizontalTranslationEnabled">false</item>
+    </style>
 </resources>
